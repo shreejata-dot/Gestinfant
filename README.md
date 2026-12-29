@@ -2,7 +2,8 @@
 
 Collaborators: Lucie Greco, Clément François, Judit Gervain, Isabelle Dautriche
 
-## Objective: The goal of this project is to 
+## Objective 
+The goal of this project is to 
 (i) examine the neural basis associated with the gesture processing (e.g., pointing and iconic gestures) in infancy, and 
 (ii) determine the neurodevelopmental trajectory of gesture processing during the first two years of life using a cross-sectional design.
 
